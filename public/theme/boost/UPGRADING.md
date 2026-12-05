@@ -1,6 +1,12 @@
 # theme_boost Upgrade notes
 
-## 5.3.1+
+## 5.3.2
+
+### Added
+
+- Styles previously referring to the `$primary-light-background` variable should now instead use `var(--#{$prefix}primary-light-bg)`, ensuring the layout is responsive to the current page colour mode (e.g. dark mode)
+
+  For more information see [MDL-90665](https://tracker.moodle.org/browse/MDL-90665)
 
 ### Changed
 
